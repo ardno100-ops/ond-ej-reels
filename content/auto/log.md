@@ -22,3 +22,5 @@
 | 2026-11-26 | 18:00 | 2026-11-23-c-patro-po-patru | Patro po patru (CARTOON-FLOORS), poprvé na TT | PATRO | https://app.metricool.com/planner/calendar?blogId=8031800&openWithPostUuid=1831854585782357077 |
 | 2026-11-27 | 09:30 | 2026-11-27-a-den-poradce | Jak vypadá den finančního poradce (CARTOON, nová šablona) | DEN | https://app.metricool.com/planner/calendar?blogId=8031800&openWithPostUuid=-6629349498245853628 |
 | 2026-11-27 | 18:00 | 2026-11-27-b-myty-o-poradcich | 4 mýty o finančních poradcích (CARTOON zelená, nová scéna myth) | MÝTUS | https://app.metricool.com/planner/calendar?blogId=8031800&openWithPostUuid=-8269635619912400285 |
+| 2026-11-28 | – | 2026-11-28-a-trener-vs-mentor | Trenér vs. mentor (CARTOON zelená, nová scéna board) – TT nenaplánováno (schválení nedošlo), IG ručně | MENTOR | – |
+| 2026-11-28 | – | 2026-11-28-b-start-pri-skole | Jak začít při škole (CARTOON zelená, nová scéna ladder/schody) – TT nenaplánováno (schválení), IG ručně | ŠKOLA | – |

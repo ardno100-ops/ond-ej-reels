@@ -119,3 +119,8 @@ Automat se tímto souborem řídí **před** RULES.md tam, kde se liší. Poledn
 - Cílová délka **30–40 s**, **7–10 scén** po 70–130 snímcích.
 - Témata z PRIORITY v TOPICS.md mají přednost.
 - Po každém reportu: přepiš scoreboard novými čísly (zhlédnutí, skip, sledování, sdílení, komentáře) a uprav sekce ✅/❌/Experimenty, když data ukážou něco nového (min. 3 videa na závěr).
+
+## 📊 Zjištění z 28. 11.
+- Ruční TT meme #jojoreference: **3 521 zhl., 931 lajků, 133 komentářů, 130 sdílení** – víc než všech ~25 automatických TT dohromady v komentářích. Automatické TT dál 189–266 zhl., 0 komentářů.
+- IG: Den poradce (CARTOON) 116 zhl., **skip 63,2 %** – nejlepší skip od 19. 11.; Patro po patru 329 zhl. (72,2 %). IG sledující 499, dosah 27. 11. 357.
+- 28. 11. TT přes Metricool znovu neproběhlo (schválení bez odpovědi) → doporučeno nahrát TT ručně s trending zvukem.
