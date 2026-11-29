@@ -124,3 +124,8 @@ Automat se tímto souborem řídí **před** RULES.md tam, kde se liší. Poledn
 - Ruční TT meme #jojoreference: **3 521 zhl., 931 lajků, 133 komentářů, 130 sdílení** – víc než všech ~25 automatických TT dohromady v komentářích. Automatické TT dál 189–266 zhl., 0 komentářů.
 - IG: Den poradce (CARTOON) 116 zhl., **skip 63,2 %** – nejlepší skip od 19. 11.; Patro po patru 329 zhl. (72,2 %). IG sledující 499, dosah 27. 11. 357.
 - 28. 11. TT přes Metricool znovu neproběhlo (schválení bez odpovědi) → doporučeno nahrát TT ručně s trending zvukem.
+
+## 📊 Zjištění z 29. 11.
+- 28. 11. nevyšlo nic (TT schválení bez odpovědi, IG nepostnuto) → IG dosah spadl z 357 na **127**, sledující 498. Potvrzuje: dosah = počet postnutých reelů.
+- Skóre CARTOON zelená (3 videa na IG): Den poradce skip 63,2 % (nejlepší od 19. 11.), Patro 72,5 %. TT: Mýty 189, Den 228, Patro 228 – stejný strop jako ostatní automaty.
+- Experimenty glow/mono/délka bez nových dat (žádné nové video 2 dny). Vítěz zatím nevyhlášen.
