@@ -25,3 +25,4 @@
 | 2026-11-28 | – | 2026-11-28-a-trener-vs-mentor | Trenér vs. mentor (CARTOON zelená, nová scéna board) – TT nenaplánováno (schválení nedošlo), IG ručně | MENTOR | – |
 | 2026-11-28 | – | 2026-11-28-b-start-pri-skole | Jak začít při škole (CARTOON zelená, nová scéna ladder/schody) – TT nenaplánováno (schválení), IG ručně | ŠKOLA | – |
 | 2026-11-29 | 09:30/18:00 | 2026-11-28-a/b (znovu) | Trenér vs. mentor + Start při škole – včera nevyšly, nasazeny dnes (CARTOON zelená); TT schválení opět bez odpovědi | MENTOR / ŠKOLA | – |
+| 2026-11-30 | 09:30/18:00 | 2026-11-28-a/b (znovu) | Trenér vs. mentor + Start při škole – 3. den nevyšly; nové video nerenderováno (zásoba 2 hotových), TT plánování nezkoušeno – čeká na „Vždy povolit“ | MENTOR / ŠKOLA | – |
