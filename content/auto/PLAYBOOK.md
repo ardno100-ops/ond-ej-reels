@@ -133,3 +133,8 @@ Automat se tímto souborem řídí **před** RULES.md tam, kde se liší. Poledn
 ## 📊 Zjištění z 30. 11.
 - 3. den bez nového postu: IG dosah 357 → 127 → **103**, sledující 500 → 497 (−3). TT bez nových videí, sledující 1 348.
 - Bez nových videí žádná nová data pro experimenty. Pauza = pokles; pravidelnost je teď důležitější než styl.
+
+## 📊 Zjištění z 1. 12.
+- IG dosah 30. 11. **230** (z 103) – bez nového reelu, asi Stories/profil. Sledující 496 (−4 za 4 dny bez postu).
+- Ruční TT #CapCut (29. 11.) 262 zhl., 21 lajků – ruční upload má 4–10× víc lajků než automaty (2–5). #jojoreference už 3 818 zhl., 1 000 lajků, 135 komentářů.
+- Dlouhodobě: ruční TT s vlastním zvukem/humorem > automatický TT. Doporučení zůstává: TT nahrávat ručně, automat dodává videa.
