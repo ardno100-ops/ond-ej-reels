@@ -1,0 +1,13 @@
+{
+ "id": "2026-12-02-prvni-schuzka",
+ "slides": [
+  {"kicker": "Schůzka · Krok za krokem", "title": ["Jak vypadá"], "accent": ["první schůzka", "s klientem?"], "body": "Žádný tlak, žádné přemlouvání. Projeď si to krok po kroku.", "bigNumber": "?", "titleSize": 84},
+  {"kicker": "Příprava", "title": ["Nejdřív otázky."], "accent": ["Ne produkty."], "body": "Než přijdeš, víš, na co se zeptat. Co klient řeší, co plánuje, co ho trápí.", "bigNumber": "01"},
+  {"kicker": "Poslech", "title": ["Většinu času mluví klient."], "accent": ["Ty posloucháš."], "body": "Byt, rezerva, rodina, důchod. Lidi to řeší, jen jim to ještě nikdo nepomohl dát dohromady.", "bigNumber": "02"},
+  {"kicker": "Přehled", "title": ["Dáte to na papír."], "accent": ["Poprvé celé."], "body": "Příjmy, výdaje, cíle. Spousta lidí vidí svoje finance pohromadě poprvé v životě.", "bigNumber": "03"},
+  {"kicker": "Plán", "title": ["Plán podle cílů."], "accent": ["Ne podle produktu."], "body": "Nejdřív co chce klient, pak jak na to. Rozhoduje on, ty vysvětluješ.", "bigNumber": "04"},
+  {"kicker": "Mentor", "title": ["První schůzky"], "accent": ["nejdeš sám."], "body": "Mentor jde s tebou, ukáže ti to v praxi a potom to spolu rozeberete.", "bigNumber": "05"},
+  {"kicker": "Rozdíl", "title": ["Před a po."], "accent": ["Jedna schůzka."], "columns": [{"head": "Před", "text": "Žádný přehled. Odkládá to. Neví, kde začít."}, {"head": "Po", "text": "Ví, kde je, kam chce a jaký je další krok."}], "bigNumber": "06"},
+  {"kicker": "Další krok", "title": ["Chceš to zkusit", "na vlastní kůži?"], "accent": ["Hledám pár lidí."], "cta": "Napiš mi „SCHŮZKA“", "body": "Pošlu ti, jak začít: školení, mentor a tým. Spolupráce na živnostenský list, příjem závisí na výkonu a není zaručen."}
+ ]
+}
