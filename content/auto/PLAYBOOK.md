@@ -138,3 +138,8 @@ Automat se tímto souborem řídí **před** RULES.md tam, kde se liší. Poledn
 - IG dosah 30. 11. **230** (z 103) – bez nového reelu, asi Stories/profil. Sledující 496 (−4 za 4 dny bez postu).
 - Ruční TT #CapCut (29. 11.) 262 zhl., 21 lajků – ruční upload má 4–10× víc lajků než automaty (2–5). #jojoreference už 3 818 zhl., 1 000 lajků, 135 komentářů.
 - Dlouhodobě: ruční TT s vlastním zvukem/humorem > automatický TT. Doporučení zůstává: TT nahrávat ručně, automat dodává videa.
+
+## 📊 Zjištění z 2. 12.
+- IG dosah 30. 11. 230 → 1. 12. 202, sledující 497 (stabilní). Žádný nový IG reel od 27. 11.
+- Žádná nová data k experimentům. Nový carousel 2. 12. (První schůzka, bigNumber bez ilustrací) – vyhodnotit, až vyjde.
+- Knihovna ilustrací má jen 3 obrázky → potřeba nových od majitele pro další karusely.
