@@ -28,3 +28,4 @@
 | 2026-11-30 | 09:30/18:00 | 2026-11-28-a/b (znovu) | Trenér vs. mentor + Start při škole – 3. den nevyšly; nové video nerenderováno (zásoba 2 hotových), TT plánování nezkoušeno – čeká na „Vždy povolit“ | MENTOR / ŠKOLA | – |
 | 2026-12-01 | 09:30/18:00 | 2026-11-28-a/b (znovu) | Trenér vs. mentor + Start při škole – stále nezveřejněno; majitel 29. 11. ručně postnul vlastní TT (#CapCut) | MENTOR / ŠKOLA | – |
 | 2026-12-02 | 09:30 | carousel 2026-12-02-prvni-schuzka | Jak vypadá první schůzka s klientem (carousel, bigNumber – ilustrace z knihovny použity minulý týden) | SCHŮZKA | – (TT ručně) |
+| 2026-12-03 | 09:30/18:00 | 2026-11-28-a (znovu) + carousel 2026-12-02 (znovu) | Trenér vs. mentor + carousel První schůzka – zásoba 3 nezveřejněných kusů, nový render pozastaven | MENTOR / SCHŮZKA | – |
