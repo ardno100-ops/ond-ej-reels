@@ -143,3 +143,9 @@ Automat se tímto souborem řídí **před** RULES.md tam, kde se liší. Poledn
 - IG dosah 30. 11. 230 → 1. 12. 202, sledující 497 (stabilní). Žádný nový IG reel od 27. 11.
 - Žádná nová data k experimentům. Nový carousel 2. 12. (První schůzka, bigNumber bez ilustrací) – vyhodnotit, až vyjde.
 - Knihovna ilustrací má jen 3 obrázky → potřeba nových od majitele pro další karusely.
+
+### Zjištění 3. 12. (polední report)
+- Od 27. 11. žádné nové video na IG ani TT (kromě ručního TT 29. 11. #CapCut – 295 zhl.). Bez nových dat žádná změna pravidel.
+- IG sledující 500 → 497 za týden, dosah 1. 12. 202 (30. 11. 230). Pauza dál ukrajuje dosah i sledující.
+- TT sledující 1348 → 1347.
+- Experimenty (glow vs. mono, CTA, délka) beze změny – nové vzorky chybí. Priorita: dostat ven 3 hotové kusy ze skladu.
