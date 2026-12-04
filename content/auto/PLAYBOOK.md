@@ -149,3 +149,7 @@ Automat se tímto souborem řídí **před** RULES.md tam, kde se liší. Poledn
 - IG sledující 500 → 497 za týden, dosah 1. 12. 202 (30. 11. 230). Pauza dál ukrajuje dosah i sledující.
 - TT sledující 1348 → 1347.
 - Experimenty (glow vs. mono, CTA, délka) beze změny – nové vzorky chybí. Priorita: dostat ven 3 hotové kusy ze skladu.
+
+### Zjištění 4. 12. (polední report)
+- Stále žádný nový post od 27. 11. (8. den). IG sledující 497 stabilní (1.–2. 12.), dosah 2. 12. 196 (1. 12. 202). TT 1347.
+- Pravidla ani experimenty beze změny – bez nových vzorků nelze vyhodnocovat.
