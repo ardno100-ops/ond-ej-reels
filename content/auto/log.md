@@ -30,3 +30,4 @@
 | 2026-12-02 | 09:30 | carousel 2026-12-02-prvni-schuzka | Jak vypadá první schůzka s klientem (carousel, bigNumber – ilustrace z knihovny použity minulý týden) | SCHŮZKA | – (TT ručně) |
 | 2026-12-03 | 09:30/18:00 | 2026-11-28-a (znovu) + carousel 2026-12-02 (znovu) | Trenér vs. mentor + carousel První schůzka – zásoba 3 nezveřejněných kusů, nový render pozastaven | MENTOR / SCHŮZKA | – |
 | 2026-12-04 | 09:30/18:00 | 2026-11-28-a/b (znovu) | Trenér vs. mentor + Start při škole – 7. den bez postu, zásoba 3 kusů, nový render pozastaven; TT neplánováno (čeká „Vždy povolit“) | MENTOR / ŠKOLA | – |
+| 2026-12-05 | 09:30/18:00 | 2026-11-28-b + carousel 2026-12-02 (znovu) | Start při škole + carousel První schůzka – 9. den bez postu, nový render pozastaven; TT neplánováno | ŠKOLA / SCHŮZKA | – |
