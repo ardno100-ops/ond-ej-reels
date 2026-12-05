@@ -153,3 +153,8 @@ Automat se tímto souborem řídí **před** RULES.md tam, kde se liší. Poledn
 ### Zjištění 4. 12. (polední report)
 - Stále žádný nový post od 27. 11. (8. den). IG sledující 497 stabilní (1.–2. 12.), dosah 2. 12. 196 (1. 12. 202). TT 1347.
 - Pravidla ani experimenty beze změny – bez nových vzorků nelze vyhodnocovat.
+
+### Zjištění 5. 12. (polední report)
+- Stále žádný nový reel/TT od 27. 11. (9. den). IG sledující 497 → 495.
+- ALE IG dosah vyskočil: 3. 12. 391, 4. 12. 464 (1.–2. 12. ~200) bez nového reelu → nejspíš stories / starší obsah / profilové návštěvy. Ověřit u majitele, co dělal – pokud stories, je to levný způsob, jak držet dosah.
+- Pravidla ani experimenty beze změny.
