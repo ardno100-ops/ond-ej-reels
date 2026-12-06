@@ -158,3 +158,7 @@ Automat se tímto souborem řídí **před** RULES.md tam, kde se liší. Poledn
 - Stále žádný nový reel/TT od 27. 11. (9. den). IG sledující 497 → 495.
 - ALE IG dosah vyskočil: 3. 12. 391, 4. 12. 464 (1.–2. 12. ~200) bez nového reelu → nejspíš stories / starší obsah / profilové návštěvy. Ověřit u majitele, co dělal – pokud stories, je to levný způsob, jak držet dosah.
 - Pravidla ani experimenty beze změny.
+
+### Zjištění 6. 12. (polední report)
+- IG dosah: 4. 12. 465 → 5. 12. 160 (skok 3.–4. 12. byl jednorázový). Sledující 495 → 496. TT 1346.
+- Od dnešního dne platí HORMOZI FRAMEWORK (RULES.md) – nová řada videí; první „Kdyby mi bylo 20“ (hook podminka, GIVE, lead magnet PLÁN). Scoreboard nově sleduj i podle typu háčku a GIVE/ASK.
