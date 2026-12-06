@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-06-b-kdyby-mi-bylo-20",
+  "audio": "auto/2026-12-06-b-kdyby-mi-bylo-20.wav",
+  "look": "cartoon-green",
+  "hook": "podminka",
+  "type": "GIVE",
+  "script": "Kdyby mi bylo znovu 20 a začínal jsem od nuly, udělal bych tyhle tři věci. A ta třetí je ta, kterou skoro nikdo nedělá. Jedna: naučil bych se prodávat. Každý byznys stojí na prodeji. A prodej není tlačit, je to umět se ptát a poslouchat. Dva: šel bych mezi lidi, co jsou dál než já. Jsi průměr lidí kolem sebe. Tři: objem. Deset hovorů denně, i když devět řekne ne. Svaly rostou z opakování, dovednosti taky. Prodej, lidi, objem. V tomhle pořadí. Napiš PLÁN a pošlu ti můj plán prvních 90 dní zdarma.",
+  "scenes": [
+    {"dur": 72, "set": {"k": "big", "instant": true, "lines": [{"t": "KDYBY MI BYLO 20,"}, {"t": "UDĚLAL BYCH", "green": true}, {"t": "TYHLE 3 VĚCI.", "green": true}]}},
+    {"dur": 72, "badge": "POZOR", "set": {"k": "think", "text": "TA TŘETÍ?"}, "caps": ["Ta třetí je ta,", "kterou skoro nikdo nedělá."]},
+    {"dur": 96, "badge": "1 / PRODEJ", "set": {"k": "office", "phone": true}, "caps": ["Naučil bych se prodávat.", "Každý byznys stojí na prodeji."]},
+    {"dur": 96, "badge": "PRODEJ = OTÁZKY", "set": {"k": "cafe", "bubbles": ["CO ŘEŠÍŠ?", "KDE CHCEŠ BÝT?", "POSLOUCHÁM"]}, "caps": ["Prodej není tlačit.", "Je to ptát se a poslouchat."]},
+    {"dur": 96, "badge": "2 / LIDI", "set": {"k": "team", "n": 4}, "caps": ["Šel bych mezi lidi, co jsou dál.", "Jsi průměr lidí kolem sebe."]},
+    {"dur": 108, "badge": "3 / OBJEM", "set": {"k": "office", "stamps": true}, "caps": ["10 hovorů denně.", "I když 9 řekne NE."]},
+    {"dur": 84, "badge": "JAKO VE FITKU", "set": {"k": "gym"}, "caps": ["Svaly rostou z opakování.", "Dovednosti taky."]},
+    {"dur": 120, "badge": "SHRNUTÍ", "set": {"k": "ladder", "steps": ["PRODEJ", "LIDI", "OBJEM"]}, "caps": ["Prodej. Lidi. Objem.", "V tomhle pořadí."]},
+    {"dur": 126, "set": {"k": "cta", "word": "PLÁN", "sub": "Pošlu ti můj plán prvních 90 dní. Zdarma.", "foot": "Spolupráce na živnostenský list. Příjem závisí na výkonu a není zaručen."}}
+  ]
+}

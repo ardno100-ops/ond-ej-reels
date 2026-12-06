@@ -1,5 +1,47 @@
 # Automatické zkušební reely – pravidla
 
+## 🔥 HORMOZI FRAMEWORK – NEJVYŠŠÍ PRIORITA (rozhodnutí majitele 6. 12.: „předělej to podle Alexe Hormoziho“)
+Vše níže v tomto souboru platí jen tam, kde to není v rozporu s touto sekcí. Compliance (sekce Bezpečnost) platí VŽDY.
+
+### 1. HOOK → RETAIN → REWARD (každé video)
+- **HOOK (0–3 s):** žádné intro, žádné „ahoj“. První věta = callout + slib. Text na 1. snímku, vizuál i první titulek říkají TOTÉŽ.
+  Formáty háčků (střídej, zapiš do specu `"hook": "<typ>"`):
+  `label` („Je ti 20 a chodíš do fitka? Tohle je pro tebe.“), `podminka` („Kdyby mi bylo znovu 20, udělal bych tyhle 3 věci.“),
+  `list` („3 věci, které tě naučí víc než škola.“), `kontra` („Brigáda je nejdražší práce, jakou můžeš mít.“),
+  `prikaz` („Přestaň hledat práci. Začni hledat mentora.“), `pribeh` („Před rokem jsem volal prvnímu klientovi. Řekl NE.“),
+  `otazka-ano` („Chceš vlastní byznys, ale nevíš, kde začít?“).
+- **RETAIN:** obsah jako číslovaný seznam nebo kroky; hned po háčku **open loop** („ta třetí je ta, kterou skoro nikdo nedělá“).
+  Nový obraz/titulek každé 2–3 s, žádné hluché místo. Délka 25–40 s.
+- **REWARD:** divák musí dostat přesně to, co háček slíbil – konkrétní věc, kterou může udělat DNES. Žádné vágní „věř si“.
+
+### 2. Dej „CO“ a „PROČ“ zdarma, „JAK“ nabídni (give away the secrets, sell the implementation)
+- Video dá celou myšlenku zdarma. CTA nabízí **implementaci**: konkrétní lead magnet poslaný do DM po komentáři.
+- Lead magnety (soubory v `content/leadmagnets/` – majitel je posílá do DM):
+  PLÁN = `plan-90-dni.md` (plán prvních 90 dní), další přidávej (TEST = „7 otázek: jsi na finance stavěný?“, SKRIPT = „první telefonát“).
+  CTA formát: „Napiš <SLOVO> a pošlu ti <konkrétní věc> zdarma.“ Když lead magnet neexistuje, NAPIŠ HO dřív, než ho slíbíš.
+
+### 3. Give : Ask = 3 : 1
+- 3 videa čistá hodnota (měkké CTA na lead magnet), 1 video přímý nábor („hledám 3 lidi do týmu na jaro“). Zapiš do `log.md` sloupec typ (GIVE/ASK).
+
+### 4. Value equation pro nábor (bez slibů příjmu)
+Hodnota = (vysněný výsledek × pravděpodobnost úspěchu) / (čas × úsilí).
+- Výsledek: vlastní byznys, dovednost prodávat, tým, klienti, svoboda rozvrhu. NIKDY částky.
+- Pravděpodobnost: mentor, zaškolení 6–8 týdnů zdarma, systém, reálné příběhy majitele (proof).
+- Čas: první schůzky s mentorem během týdnů. Úsilí: začneš při škole/práci, všechno se naučíš.
+
+### 5. Proof > sliby, „document, don't create“
+- Reálné detaily majitele (TOPICS.md „OD MAJITELE“) mají přednost: počty hovorů, schůzek, první NE, chyby, co se naučil. Žádné příjmy.
+- Mluv v 1. osobě („udělal bych“, „naučil jsem se“), konkrétně: čísla úsilí (10 hovorů denně), ne čísla výdělku.
+
+### 6. Víc toho, co funguje
+- Top 20 % videí (PLAYBOOK) **předělej s 3 novými háčky** (stejné tělo, jiný začátek) – Hormozi: háček je 80 % výsledku.
+- Každý týden aspoň 1 remake vítěze. Nové téma jen když nemáš vítěze k recyklaci.
+
+### 7. Talking head > animace (doporučení pro majitele)
+- K animovanému reelu přidej do caption souboru sekci **„🎥 Natoč sám (30 s)“**: tentýž scénář jako 3–5 vět k řeči do kamery
+  (háček, 3 body, CTA). Majitel si vybere: animace, nebo vlastní tvář (vyšší důvěra).
+
+
 > **Nejdřív si přečti `content/auto/PLAYBOOK.md`** – data z minulých videí mají přednost před tímto souborem.
 
 Účet: Instagram @ondrej_zemanek_finance (Metricool brand id **8031800**, timezone Europe/Prague).

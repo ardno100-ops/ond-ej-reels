@@ -26,7 +26,7 @@ export type CartoonSet =
 	| {k: 'home'}
 	| {k: 'think'; text: string}
 	| {k: 'split'; left: string; right: string}
-	| {k: 'big'; lines: {t: string; green?: boolean}[]}
+	| {k: 'big'; lines: {t: string; green?: boolean}[]; instant?: boolean}
 	| {k: 'myth'; n: number; myth: string; truth: string}
 	| {k: 'board'; title: string; items: string[]}
 	| {k: 'ladder'; steps: string[]}
@@ -271,7 +271,7 @@ const SetView: React.FC<{s: CartoonSet; dur: number}> = ({s, dur}) => {
 				<AbsoluteFill style={{background: `radial-gradient(ellipse 80% 55% at 50% 45%, #163a28 0%, ${BG} 70%)`}}>
 					<div style={{position: 'absolute', top: 560, left: 50, right: 50, textAlign: 'center', fontFamily: FONT, fontWeight: 900}}>
 						{s.lines.map((l, i) => {
-							const k = f - 4 - i * 10;
+							const k = s.instant ? 99 : f - 4 - i * 10;
 							const sc = interpolate(k, [0, 5, 9], [1.6, 0.96, 1], clamp);
 							return (
 								<div key={i} style={{fontSize: 92, lineHeight: 1.1, color: l.green ? GREEN : '#fff', textShadow: '0 6px 0 #000', transform: `scale(${sc})`, opacity: k >= 0 ? 1 : 0}}>
@@ -406,7 +406,7 @@ const SceneView: React.FC<{s: CartoonScene; last: boolean}> = ({s, last}) => {
 	const fade = last ? 1 : interpolate(f, [s.dur - 5, s.dur], [1, 0], clamp);
 	const inn = interpolate(f, [0, 5], [0, 1], clamp);
 	return (
-		<AbsoluteFill style={{opacity: Math.min(fade, s.set.k === 'street' ? 1 : inn), background: BG}}>
+		<AbsoluteFill style={{opacity: Math.min(fade, s.set.k === 'street' || (s.set.k === 'big' && s.set.instant) ? 1 : inn), background: BG}}>
 			<SetView s={s.set} dur={s.dur} />
 			{s.badge ? <Badge text={s.badge} time={s.time} /> : null}
 			{s.caps && s.caps.length ? <Caps caps={s.caps} dur={s.dur} /> : null}
