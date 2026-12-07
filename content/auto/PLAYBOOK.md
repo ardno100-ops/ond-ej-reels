@@ -162,3 +162,8 @@ Automat se tímto souborem řídí **před** RULES.md tam, kde se liší. Poledn
 ### Zjištění 6. 12. (polední report)
 - IG dosah: 4. 12. 465 → 5. 12. 160 (skok 3.–4. 12. byl jednorázový). Sledující 495 → 496. TT 1346.
 - Od dnešního dne platí HORMOZI FRAMEWORK (RULES.md) – nová řada videí; první „Kdyby mi bylo 20“ (hook podminka, GIVE, lead magnet PLÁN). Scoreboard nově sleduj i podle typu háčku a GIVE/ASK.
+
+### Zjištění 7. 12. (polední report)
+- Majitel 6. 12. ve 14:00 ručně postnul vlastní TT (#gymbro #czech #motivation #gym #progress) – osobní gym obsah, čísla Metricool zatím nevrací.
+- IG data za 6. 12. zatím chybí; sledující 496, dosah 5. 12. 160. TT 1346.
+- Hormozi reely (Kdyby mi bylo 20, Brigáda) zatím nezveřejněny → bez vyhodnocení. Vlastní gym videa majitele (jojoreference 3 905 zhl.) jsou silný formát → zvážit hook z jeho videí + nábor v popisku.
