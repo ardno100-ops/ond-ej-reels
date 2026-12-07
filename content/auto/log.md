@@ -33,3 +33,5 @@
 | 2026-12-05 | 09:30/18:00 | 2026-11-28-b + carousel 2026-12-02 (znovu) | Start při škole + carousel První schůzka – 9. den bez postu, nový render pozastaven; TT neplánováno | ŠKOLA / SCHŮZKA | – |
 | 2026-12-06 | 09:30/18:00 | 2026-11-28-a/b (znovu) | Trenér vs. mentor + Start při škole – 10. den bez postu, nový render pozastaven; TT neplánováno | MENTOR / ŠKOLA | – |
 | 2026-12-06 | 18:00 | 2026-12-06-b-kdyby-mi-bylo-20 | NOVÝ – Hormozi framework: hook podmínka „Kdyby mi bylo 20“, 3 body + open loop, lead magnet PLÁN (CARTOON zelená, GIVE) | PLÁN | – (TT ručně) |
+| 2026-12-07 | 09:30 | 2026-12-06-b-kdyby-mi-bylo-20 (znovu) | Kdyby mi bylo 20 – hook podminka, GIVE (CARTOON zelená) | PLÁN | – (TT ručně) |
+| 2026-12-07 | 18:00 | 2026-12-07-b-brigada-nejdrazsi | NOVÝ – Brigáda je nejdražší práce: hook kontra + open loop, 3 důvody, GIVE (CARTOON zelená) | TEST | – (TT ručně) |

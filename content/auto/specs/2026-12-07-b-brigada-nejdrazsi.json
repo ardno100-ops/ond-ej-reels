@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-07-b-brigada-nejdrazsi",
+  "audio": "auto/2026-12-07-b-brigada-nejdrazsi.wav",
+  "look": "cartoon-green",
+  "hook": "kontra",
+  "type": "GIVE",
+  "script": "Brigáda je nejdražší práce, jakou můžeš mít. Ne kvůli penězům, ale kvůli času. Tři důvody – a ten poslední tě naštve. Jedna: prodáváš hodiny a těch má každý stejně. Dva: nenaučíš se nic, co bude mít cenu za pět let. Tři: každý rok začínáš od nuly – žádní klienti, žádné kontakty, nic se nesčítá. Co místo toho? Hledej práci, kde se naučíš něco, co roste. Spokojený klient ti přivede dalšího. Napiš TEST a pošlu ti sedm otázek, podle kterých zjistíš, jestli jsi na finance stavěný.",
+  "scenes": [
+    {"dur": 72, "set": {"k": "big", "instant": true, "lines": [{"t": "BRIGÁDA JE"}, {"t": "NEJDRAŽŠÍ PRÁCE,", "green": true}, {"t": "JAKOU MŮŽEŠ MÍT.", "green": true}]}},
+    {"dur": 84, "badge": "PROČ?", "set": {"k": "calendar", "label": "TVŮJ ČAS"}, "caps": ["Ne kvůli penězům. Kvůli času.", "3 důvody. Ten poslední tě naštve."]},
+    {"dur": 96, "badge": "1 / HODINY", "set": {"k": "split", "left": "PRODÁVÁŠ HODINY", "right": "STAVÍŠ HODNOTU"}, "caps": ["Prodáváš hodiny.", "A těch má každý stejně."]},
+    {"dur": 90, "badge": "2 / NIC NOVÉHO", "set": {"k": "think", "text": "CO UMÍM?"}, "caps": ["Nenaučíš se nic,", "co bude mít cenu za 5 let."]},
+    {"dur": 120, "badge": "3 / OD NULY", "set": {"k": "board", "title": "KAŽDÝ ROK OD NULY", "items": ["ŽÁDNÍ KLIENTI", "ŽÁDNÉ KONTAKTY", "NIC SE NESČÍTÁ"]}, "caps": ["Každý rok začínáš znovu.", "Nic se nesčítá."]},
+    {"dur": 72, "set": {"k": "big", "lines": [{"t": "HLEDEJ PRÁCI,"}, {"t": "KDE SE NAUČÍŠ", "green": true}, {"t": "NĚCO, CO ROSTE.", "green": true}]}},
+    {"dur": 96, "badge": "SČÍTÁ SE TO", "set": {"k": "cafe", "bubbles": ["SUPER PLÁN!", "DOPORUČÍM TĚ"]}, "caps": ["Spokojený klient", "ti přivede dalšího."]},
+    {"dur": 126, "set": {"k": "cta", "word": "TEST", "sub": "Pošlu ti 7 otázek: jsi na finance stavěný? Zdarma.", "foot": "Spolupráce na živnostenský list. Příjem závisí na výkonu a není zaručen."}}
+  ]
+}
