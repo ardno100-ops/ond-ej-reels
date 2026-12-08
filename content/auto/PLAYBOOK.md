@@ -167,3 +167,8 @@ Automat se tímto souborem řídí **před** RULES.md tam, kde se liší. Poledn
 - Majitel 6. 12. ve 14:00 ručně postnul vlastní TT (#gymbro #czech #motivation #gym #progress) – osobní gym obsah, čísla Metricool zatím nevrací.
 - IG data za 6. 12. zatím chybí; sledující 496, dosah 5. 12. 160. TT 1346.
 - Hormozi reely (Kdyby mi bylo 20, Brigáda) zatím nezveřejněny → bez vyhodnocení. Vlastní gym videa majitele (jojoreference 3 905 zhl.) jsou silný formát → zvážit hook z jeho videí + nábor v popisku.
+
+### Zjištění 8. 12. (polední report)
+- Vlastní TT majitele 6. 12. (#gymbro, osobní gym video): 407 zhlédnutí – víc než každé automatické TT video (210–290). Potvrzuje: tvář majitele + gym > animace.
+- IG: 6. 12. dosah 80 (minimum), 7. 12. 187; sledující 495 → 496. Hormozi reely stále nezveřejněny.
+- Doporučení: majitel natáčí sám (sekce „Natoč sám“ v captionech), animace jako záloha.
