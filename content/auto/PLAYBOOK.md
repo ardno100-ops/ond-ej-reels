@@ -172,3 +172,7 @@ Automat se tímto souborem řídí **před** RULES.md tam, kde se liší. Poledn
 - Vlastní TT majitele 6. 12. (#gymbro, osobní gym video): 407 zhlédnutí – víc než každé automatické TT video (210–290). Potvrzuje: tvář majitele + gym > animace.
 - IG: 6. 12. dosah 80 (minimum), 7. 12. 187; sledující 495 → 496. Hormozi reely stále nezveřejněny.
 - Doporučení: majitel natáčí sám (sekce „Natoč sám“ v captionech), animace jako záloha.
+
+### Zjištění 9. 12. (polední report)
+- Vlastní gym TT majitele (6. 12.): 462 zhl. a roste; TT sledující 1346 → 1349 (+3 po jeho videu). IG sledující 496 → 498, dosah 8. 12. 206 (7. 12. 187).
+- Potvrzeno: osobní obsah majitele roste i bez automatů. Priorita: jeho tvář + Hormozi scénáře.
