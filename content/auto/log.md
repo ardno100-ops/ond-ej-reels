@@ -37,3 +37,4 @@
 | 2026-12-07 | 18:00 | 2026-12-07-b-brigada-nejdrazsi | NOVÝ – Brigáda je nejdražší práce: hook kontra + open loop, 3 důvody, GIVE (CARTOON zelená) | TEST | – (TT ručně) |
 | 2026-12-08 | 09:30/18:00 | 2026-12-07-b + 2026-12-06-b (znovu) | Brigáda je nejdražší práce + Kdyby mi bylo 20 – zásoba 2 nezveřejněných Hormozi reelů, nový render vynechán (GIVE/GIVE) | TEST / PLÁN | – (TT ručně) |
 | 2026-12-09 | 09:30/18:00 | carousel 2026-12-02 + 2026-12-07-b (znovu) | Carousel První schůzka (středa) + Brigáda je nejdražší práce – zásoba nezveřejněna, nový render vynechán | SCHŮZKA / TEST | – (TT ručně) |
+| 2026-12-10 | 09:30/18:00 | 2026-12-06-b + 2026-12-07-b (znovu) | Kdyby mi bylo 20 + Brigáda je nejdražší práce – zásoba nezveřejněna, nový render vynechán (GIVE/GIVE) | PLÁN / TEST | – (TT ručně) |
