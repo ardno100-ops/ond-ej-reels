@@ -176,3 +176,7 @@ Automat se tímto souborem řídí **před** RULES.md tam, kde se liší. Poledn
 ### Zjištění 9. 12. (polední report)
 - Vlastní gym TT majitele (6. 12.): 462 zhl. a roste; TT sledující 1346 → 1349 (+3 po jeho videu). IG sledující 496 → 498, dosah 8. 12. 206 (7. 12. 187).
 - Potvrzeno: osobní obsah majitele roste i bez automatů. Priorita: jeho tvář + Hormozi scénáře.
+
+### Zjištění 10. 12. (polední report)
+- IG: dosah roste i bez nových reelů – 7. 12. 187, 8. 12. 206, 9. 12. 221; sledující 498 → 497. TT 1349, gym TT majitele 462 zhl. (ustálilo se).
+- Hormozi reely stále nezveřejněny – žádná nová data k vyhodnocení.
