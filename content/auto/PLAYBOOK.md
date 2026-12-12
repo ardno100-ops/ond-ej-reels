@@ -180,3 +180,8 @@ Automat se tímto souborem řídí **před** RULES.md tam, kde se liší. Poledn
 ### Zjištění 10. 12. (polední report)
 - IG: dosah roste i bez nových reelů – 7. 12. 187, 8. 12. 206, 9. 12. 221; sledující 498 → 497. TT 1349, gym TT majitele 462 zhl. (ustálilo se).
 - Hormozi reely stále nezveřejněny – žádná nová data k vyhodnocení.
+
+### Zjištění 12. 12. (polední report)
+- Majitel 11. 12. v 17:11 ručně postnul TT bez popisku: 136 zhl. (zatím). Gym TT z 6. 12.: 484 zhl.
+- Bez popisku/CTA = video nesbírá leady → doporučit vždy aspoň 1 řádek + „Napiš PLÁN“.
+- IG dosah roste: 9. 12. 229 → 10. 12. 327 → 11. 12. 350; sledující 497 → 498. TT 1348.
