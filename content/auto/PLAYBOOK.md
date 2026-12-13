@@ -185,3 +185,8 @@ Automat se tímto souborem řídí **před** RULES.md tam, kde se liší. Poledn
 - Majitel 11. 12. v 17:11 ručně postnul TT bez popisku: 136 zhl. (zatím). Gym TT z 6. 12.: 484 zhl.
 - Bez popisku/CTA = video nesbírá leady → doporučit vždy aspoň 1 řádek + „Napiš PLÁN“.
 - IG dosah roste: 9. 12. 229 → 10. 12. 327 → 11. 12. 350; sledující 497 → 498. TT 1348.
+
+### 13. 12. – polední data
+- IG: sledující 499 (12. 12.) vs. 498 (11. 12.); dosah 220 vs. 350; profilové aktivity 26 (týdenní max). Žádný nový Reel za 14 dní → dosah drží jen stories/profil.
+- TT: 1348 sledujících, beze změny. Videa za 14 dní: jen vlastní majitele – gym 6. 12. = 484 views (TOP), 11. 12. bez popisku = 136 (nejslabší).
+- Poučení: gym video s hashtagy a tváří > video bez popisku (3,5×). Popisek + hashtagy povinné i u vlastních videí. Experimenty (CTA slovo vs. emoji, délka) zatím bez dat – nic z automatu nevyšlo.
