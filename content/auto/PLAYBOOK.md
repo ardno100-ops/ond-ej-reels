@@ -190,3 +190,7 @@ Automat se tímto souborem řídí **před** RULES.md tam, kde se liší. Poledn
 - IG: sledující 499 (12. 12.) vs. 498 (11. 12.); dosah 220 vs. 350; profilové aktivity 26 (týdenní max). Žádný nový Reel za 14 dní → dosah drží jen stories/profil.
 - TT: 1348 sledujících, beze změny. Videa za 14 dní: jen vlastní majitele – gym 6. 12. = 484 views (TOP), 11. 12. bez popisku = 136 (nejslabší).
 - Poučení: gym video s hashtagy a tváří > video bez popisku (3,5×). Popisek + hashtagy povinné i u vlastních videí. Experimenty (CTA slovo vs. emoji, délka) zatím bez dat – nic z automatu nevyšlo.
+
+### 14. 12. – polední data
+- Metricool zatím nemá data za 13. 12. Poslední: IG 499 sledujících / dosah 220 (12. 12.), TT 1349.
+- 13. 12. nevyšlo nic (IG ani TT). Bez nových dat → žádná změna pravidel ani vyhodnocení experimentů.
