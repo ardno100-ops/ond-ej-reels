@@ -41,3 +41,4 @@
 | 2026-12-11 | 09:30/18:00 | 2026-12-07-b + 2026-12-06-b (znovu) | Brigáda + Kdyby mi bylo 20 – zásoba nezveřejněna; nový kontejner, ranní běh a poledne zpožděny (worker restart) | TEST / PLÁN | – |
 | 2026-12-12 | 09:30/18:00 | 2026-12-06-b + 2026-12-07-b (znovu) | Kdyby mi bylo 20 + Brigáda – zásoba nezveřejněna, nový render vynechán | PLÁN / TEST | – |
 | 2026-12-13 | 09:30/18:00 | 2026-12-07-b + 2026-12-06-b (znovu) | Brigáda + Kdyby mi bylo 20 – zásoba nezveřejněna, nový render vynechán | TEST / PLÁN | – |
+| 2026-12-14 | 09:30/18:00 | 2026-12-06-b + 2026-12-07-b (znovu) | Kdyby mi bylo 20 + Brigáda – zásoba stále nezveřejněna, render vynechán | PLÁN / TEST | – |
