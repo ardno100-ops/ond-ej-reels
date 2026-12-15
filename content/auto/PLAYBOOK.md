@@ -194,3 +194,8 @@ Automat se tímto souborem řídí **před** RULES.md tam, kde se liší. Poledn
 ### 14. 12. – polední data
 - Metricool zatím nemá data za 13. 12. Poslední: IG 499 sledujících / dosah 220 (12. 12.), TT 1349.
 - 13. 12. nevyšlo nic (IG ani TT). Bez nových dat → žádná změna pravidel ani vyhodnocení experimentů.
+
+### 15. 12. – polední data
+- IG 13. 12.: 498 sledujících (−1), dosah 123 (12. 12.: 220) – nejnižší za týden. 3. den po sobě pokles dosahu bez nového Reelu.
+- TT 13. 12.: 1350 sledujících (+1). Nová videa od 11. 12. žádná.
+- Poučení: bez publikace dosah IG padá ~40 % denně (350 → 220 → 123). Pravidlo trvá: priorita = cokoli zveřejnit, ideálně vlastní talking head.
