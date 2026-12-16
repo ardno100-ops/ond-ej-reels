@@ -199,3 +199,8 @@ Automat se tímto souborem řídí **před** RULES.md tam, kde se liší. Poledn
 - IG 13. 12.: 498 sledujících (−1), dosah 123 (12. 12.: 220) – nejnižší za týden. 3. den po sobě pokles dosahu bez nového Reelu.
 - TT 13. 12.: 1350 sledujících (+1). Nová videa od 11. 12. žádná.
 - Poučení: bez publikace dosah IG padá ~40 % denně (350 → 220 → 123). Pravidlo trvá: priorita = cokoli zveřejnit, ideálně vlastní talking head.
+
+### 16. 12. – polední data
+- IG 14. 12.: 497 sledujících (−1), dosah 55 (13. 12.: 123), profilové aktivity 4. Dosah za 5 dní bez Reelu: 350 → 220 → 123 → 55 (−84 %). Sledující poprvé klesají.
+- TT: 1350 (13. 12.), nová videa žádná.
+- Závěr: bez publikace účet chladne. Jakákoli publikace (i vlastní talking head bez střihu) má teď větší hodnotu než další render.
