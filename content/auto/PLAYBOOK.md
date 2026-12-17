@@ -204,3 +204,8 @@ Automat se tímto souborem řídí **před** RULES.md tam, kde se liší. Poledn
 - IG 14. 12.: 497 sledujících (−1), dosah 55 (13. 12.: 123), profilové aktivity 4. Dosah za 5 dní bez Reelu: 350 → 220 → 123 → 55 (−84 %). Sledující poprvé klesají.
 - TT: 1350 (13. 12.), nová videa žádná.
 - Závěr: bez publikace účet chladne. Jakákoli publikace (i vlastní talking head bez střihu) má teď větší hodnotu než další render.
+
+### 17. 12. – polední data
+- IG 16. 12.: 497 sledujících (15. 12.: 496), dosah 34 (15. 12.: 72), profilové aktivity 1. Dosah 7 dní bez publikace: 350 → 34 (−90 %).
+- TT: 1350 (15. 12.), nová videa žádná.
+- Beze změny pravidel – bez publikace nejsou data k vyhodnocení.
