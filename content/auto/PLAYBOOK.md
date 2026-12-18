@@ -209,3 +209,6 @@ Automat se tímto souborem řídí **před** RULES.md tam, kde se liší. Poledn
 - IG 16. 12.: 497 sledujících (15. 12.: 496), dosah 34 (15. 12.: 72), profilové aktivity 1. Dosah 7 dní bez publikace: 350 → 34 (−90 %).
 - TT: 1350 (15. 12.), nová videa žádná.
 - Beze změny pravidel – bez publikace nejsou data k vyhodnocení.
+
+### 18. 12. – polední data
+- Metricool zatím nemá data za 17. 12. Poslední: IG 497 / dosah 34 (16. 12.), TT 1350. Nic nezveřejněno, pravidla beze změny.
