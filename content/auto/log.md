@@ -46,3 +46,4 @@
 | 2026-12-16 | 09:30/18:00 | carousel první schůzka + 2026-12-07-b (znovu) | Středa: carousel ze zásoby + Brigáda – nic nezveřejněno, render vynechán | – / TEST | – |
 | 2026-12-17 | 09:30/18:00 | 2026-12-06-b + 2026-12-07-b (znovu) | Kdyby mi bylo 20 + Brigáda – nic nezveřejněno, render vynechán | PLÁN / TEST | – |
 | 2026-12-18 | 09:30/18:00 | 2026-12-07-b + 2026-12-06-b (znovu) | Brigáda + Kdyby mi bylo 20 – nic nezveřejněno, render vynechán | TEST / PLÁN | – |
+| 2026-12-19 | 09:30/18:00 | 2026-12-06-b + 2026-12-07-b (znovu) | Kdyby mi bylo 20 + Brigáda – nic nezveřejněno, render vynechán | PLÁN / TEST | – |
