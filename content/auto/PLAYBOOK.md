@@ -217,3 +217,8 @@ Automat se tímto souborem řídí **před** RULES.md tam, kde se liší. Poledn
 - IG: 18. 12. 497 sledujících, dosah 202 (17. 12.: 183; 16. 12.: 34), profilové aktivity 15. Dosah se odrazil, i když Metricool neukazuje nový Reel/post – pravděpodobně stories nebo staré příspěvky (nelze ověřit). Sledující stabilní 497.
 - TT 17. 12.: 1349 (−1).
 - Korekce předchozího závěru: pokles dosahu nebyl lineární – po dně 34 se vrátil na ~200. Nic nového nezveřejněno → pravidla beze změny.
+
+### 27. 12. – polední data (vlastní TT videa majitele)
+- 25. 12. #vanoce = 387 views (TOP), 26. 12. #vanoce #motivace #mindset = 267, 24. 12. #2026recap = 247 (nejslabší – generický souhrn).
+- IG 26. 12.: 500 sledujících, dosah 262 (nejvyšší od 11. 12.). TT 1350.
+- Poučení: sezónní téma (Vánoce) + vlastní tvář > generický recap. Majitel postuje sám ~1 video/den → automat videí zůstává vypnutý.
